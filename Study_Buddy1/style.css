@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  display: flex;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #111;
+  padding: 20px;
+}
+
+.nav-btn {
+  background: #eee;
+  color: black;
+  margin: 10px 0;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.nav-btn:hover {
+  background: #ccc;
+  transform: scale(1.05);
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  color: black;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Chat */
+.chat-container {
+  height: 200px;
+  overflow-y: auto;
+}
+
+/* Timer */
+#timer {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+}
+#progress {
+  height: 10px;
+  background: lime;
+  width: 0%;
+}
+
+/* Inputs */
+input,
+select,
+textarea,
+button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: #222;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #444;
+}
+
+/* Links */
+.links a {
+  display: block;
+  color: yellow;
+  margin: 5px 0;
+}
+
+/* Dark Mode */
+.dark {
+  background: #111 !important;
+  color: white !important;
+}

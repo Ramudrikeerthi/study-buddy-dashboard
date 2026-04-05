@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Study Buddy Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <h2>📚 Study Buddy</h2>
+      <div class="nav-btn" onclick="showSection('chat')">Dashboard</div>
+      <div class="nav-btn" onclick="showSection('notes')">Notes</div>
+      <div class="nav-btn" onclick="showSection('leaderboard')">
+        Leaderboard
+      </div>
+      <div class="nav-btn" onclick="toggleDark()">🌙 Mode</div>
+    </div>
+
+    <div class="main">
+      <h1>🚀 Welcome to Study Buddy Pro</h1>
+
+      <!-- DASHBOARD -->
+      <div id="chat-section">
+        <input id="username" placeholder="Enter name" />
+        <button onclick="saveUser()">Save</button>
+
+        <select id="language">
+          <option>Python</option>
+          <option>Java</option>
+          <option>C</option>
+          <option>C++</option>
+          <option>JavaScript</option>
+          <option>Web Dev</option>
+          <option>DSA</option>
+        </select>
+
+        <div class="card chat-container" id="chat"></div>
+
+        <input id="message" placeholder="Message" />
+        <button onclick="sendMessage()">Send</button>
+
+        <div class="card">
+          <h3>⏱ Timer</h3>
+          <div id="timer">25:00</div>
+          <div class="progress"><div id="progress"></div></div>
+
+          <button onclick="startTimer()">Start</button>
+          <button onclick="endTimer()">End</button>
+          <button onclick="resetTimer()">Reset</button>
+        </div>
+
+        <div class="card">
+          <h3>🎯 Tasks</h3>
+          <input id="taskInput" /><button onclick="addTask()">Add</button>
+          <ul id="tasks"></ul>
+        </div>
+      </div>
+
+      <!-- NOTES -->
+      <div id="notes-section" style="display: none">
+        <h2>📘 Notes</h2>
+
+        <select onchange="loadNotes(this.value)">
+          <option value="python">Python</option>
+          <option value="java">Java</option>
+          <option value="web">Web Dev</option>
+          <option value="c">C</option>
+          <option value="cpp">C++</option>
+          <option value="js">JavaScript</option>
+          <option value="dsa">DSA</option>
+        </select>
+
+        <div id="notes" class="card"></div>
+
+        <textarea id="editor" placeholder="Write notes..."></textarea>
+        <button onclick="saveNotes()">Save Notes</button>
+
+        <h3>🎥 YouTube Learning</h3>
+        <div class="links">
+          <a href="https://www.youtube.com/watch?v=rfscVS0vtbw" target="_blank"
+            >Python Beginner</a
+          >
+          <a href="https://www.youtube.com/watch?v=eIrMbAQSU34" target="_blank"
+            >Java Full</a
+          >
+          <a href="https://www.youtube.com/watch?v=HGSR3FDVkkQ" target="_blank"
+            >Web Dev</a
+          >
+          <a href="https://www.youtube.com/watch?v=8hly31xKli0" target="_blank"
+            >C Programming</a
+          >
+          <a href="https://www.youtube.com/watch?v=vLnPwxZdW4Y" target="_blank"
+            >C++</a
+          >
+          <a href="https://www.youtube.com/watch?v=PkZNo7MFNFg" target="_blank"
+            >JavaScript</a
+          >
+          <a href="https://www.youtube.com/watch?v=RBSGKlAvoiM" target="_blank"
+            >DSA</a
+          >
+        </div>
+      </div>
+
+      <!-- LEADERBOARD -->
+      <div id="leaderboard-section" style="display: none">
+        <h2>🏆 Leaderboard</h2>
+        <ul id="leaderboard"></ul>
+
+        <h3>🔥 Streak: <span id="streak">0</span></h3>
+
+        <h3>🎖 Badges</h3>
+        <div id="badges"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
